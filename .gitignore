@@ -1,0 +1,10 @@
+# Project-specific
+memory.md
+plan
+models/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
